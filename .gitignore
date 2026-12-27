@@ -1,0 +1,14 @@
+# Build and test output
+[Bb]in/
+[Oo]bj/
+TestResults/
+*.user
+.vs/
+.idea/
+node_modules/
+
+# Credentials and local runs
+.env
+.env.*
+alerts.json
+submission.json
